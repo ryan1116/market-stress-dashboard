@@ -1,39 +1,39 @@
 {
   "version": "0.2.4",
-  "generated_at": "2026-12-02T17:45:30.038798+00:00",
+  "generated_at": "2026-12-03T21:43:53.899190+00:00",
   "rate_sources": {
     "DGS10": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10",
     "DFII10": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFII10",
     "T10YIE": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=T10YIE"
   },
-  "as_of": "2026-11-30",
+  "as_of": "2026-12-02",
   "regime": "UNDETERMINED",
-  "regime_note": "ELEVATED valuation vulnerability + MODERATE discount-rate shock + UNRATED earnings confirmation.",
+  "regime_note": "ELEVATED valuation vulnerability + HIGH discount-rate shock + UNRATED earnings confirmation.",
   "pillars": {
     "valuation": {
       "label": "Valuation Vulnerability",
       "state": "ELEVATED",
-      "equity_yield_gap": 3.07,
+      "equity_yield_gap": 2.94,
       "forward_earnings_yield": 5.85,
       "forward_pe": 17.1,
       "as_of": "2026-11-20",
       "source": "FactSet Earnings Insight",
       "source_url": "https://advantage.factset.com/hubfs/Website/Resources%20Section/Research%20Desk/Earnings%20Insight/EarningsInsight_112026.pdf",
       "date_type": "REPORT_DATE",
-      "real10y": 2.78
+      "real10y": 2.91
     },
     "discount": {
       "label": "Discount-Rate Shock",
-      "state": "MODERATE",
-      "real10y": 2.78,
-      "real_1m_change_bp": 18.0,
-      "real_3m_change_bp": 34.0,
+      "state": "HIGH",
+      "real10y": 2.91,
+      "real_1m_change_bp": 29.0,
+      "real_3m_change_bp": 49.0,
       "term_premium": 0.8733,
       "term_premium_1m_change_bp": -7.9,
       "term_premium_as_of": "2026-11-27",
       "term_premium_quality": "AUTO",
       "term_premium_source": "https://fred.stlouisfed.org/series/THREEFYTP10",
-      "breakeven10y": 2.15
+      "breakeven10y": 2.16
     },
     "earnings": {
       "label": "Earnings Confirmation",
@@ -52,7 +52,7 @@
     }
   },
   "context": {
-    "nominal10y": 4.93,
+    "nominal10y": 5.07,
     "ai_credit_premium_bp": 37.0
   },
   "data_quality": {
