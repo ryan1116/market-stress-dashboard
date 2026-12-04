@@ -1,6 +1,6 @@
 {
   "version": "0.2.4",
-  "generated_at": "2026-12-03T21:43:53.899190+00:00",
+  "generated_at": "2026-12-04T11:12:16.518819+00:00",
   "rate_sources": {
     "DGS10": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10",
     "DFII10": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFII10",
