@@ -1,39 +1,39 @@
 {
   "version": "0.2.4",
-  "generated_at": "2026-12-08T07:50:02.548518+00:00",
+  "generated_at": "2026-12-09T07:00:49.058476+00:00",
   "rate_sources": {
     "DGS10": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10",
     "DFII10": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFII10",
     "T10YIE": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=T10YIE"
   },
-  "as_of": "2026-12-04",
+  "as_of": "2026-12-07",
   "regime": "UNDETERMINED",
   "regime_note": "ELEVATED valuation vulnerability + HIGH discount-rate shock + UNRATED earnings confirmation.",
   "pillars": {
     "valuation": {
       "label": "Valuation Vulnerability",
       "state": "ELEVATED",
-      "equity_yield_gap": 2.81,
+      "equity_yield_gap": 2.82,
       "forward_earnings_yield": 5.71,
       "forward_pe": 17.5,
       "as_of": "2026-12-04",
       "source": "FactSet Earnings Insight",
       "source_url": "https://advantage.factset.com/hubfs/Website/Resources%20Section/Research%20Desk/Earnings%20Insight/EarningsInsight_120426.pdf",
       "date_type": "REPORT_DATE",
-      "real10y": 2.9
+      "real10y": 2.89
     },
     "discount": {
       "label": "Discount-Rate Shock",
       "state": "HIGH",
-      "real10y": 2.9,
+      "real10y": 2.89,
       "real_1m_change_bp": 26.0,
-      "real_3m_change_bp": 47.0,
+      "real_3m_change_bp": 46.0,
       "term_premium": 0.8733,
       "term_premium_1m_change_bp": -7.9,
       "term_premium_as_of": "2026-11-27",
       "term_premium_quality": "STALE",
       "term_premium_source": "https://fred.stlouisfed.org/series/THREEFYTP10",
-      "breakeven10y": 2.11
+      "breakeven10y": 2.12
     },
     "earnings": {
       "label": "Earnings Confirmation",
