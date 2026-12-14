@@ -190,5 +190,21 @@
     "revision_surprise_60d": null,
     "analyst_revision_breadth_30d": 0.383,
     "positive_company_weight_60d": 0.629
+  },
+  {
+    "as_of": "2026-12-14",
+    "method": "SPY top-holdings weighted signed EPS revision: 100 * (current - prior) / abs(prior)",
+    "revision_formula": "100 * (current - prior) / abs(prior); zero prior excluded",
+    "source": "Alpha Vantage ETF_PROFILE + EARNINGS_ESTIMATES",
+    "coverage_weight": 0.384,
+    "companies_used": 20,
+    "revision_30d_pct": 0.688,
+    "revision_60d_pct": 2.22,
+    "revision_90d_pct": 3.542,
+    "seasonal_benchmark_60d": null,
+    "baseline_mode": "DISABLED",
+    "revision_surprise_60d": null,
+    "analyst_revision_breadth_30d": 0.464,
+    "positive_company_weight_60d": 0.735
   }
 ]

@@ -3431,7 +3431,7 @@
   },
   {
     "version": "0.2.4",
-    "generated_at": "2026-12-12T11:57:00.339944+00:00",
+    "generated_at": "2026-12-14T10:44:49.284079+00:00",
     "rate_sources": {
       "DGS10": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10",
       "DFII10": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFII10",
@@ -3470,16 +3470,16 @@
         "label": "Earnings Confirmation",
         "state": "UNRATED",
         "source_mode": "AUTO_PROXY",
-        "revision_60d": 2.46,
+        "revision_60d": 2.22,
         "seasonal_benchmark_60d": null,
         "revision_surprise": null,
         "baseline_mode": "DISABLED",
-        "coverage_weight": 0.3967,
+        "coverage_weight": 0.384,
         "companies_used": 20,
         "quality": "CURRENT",
-        "analyst_revision_breadth": 0.383,
-        "positive_company_weight": 0.629,
-        "as_of": "2026-12-07"
+        "analyst_revision_breadth": 0.464,
+        "positive_company_weight": 0.735,
+        "as_of": "2026-12-14"
       }
     },
     "context": {
