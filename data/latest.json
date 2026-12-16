@@ -1,39 +1,39 @@
 {
   "version": "0.2.4",
-  "generated_at": "2026-12-15T16:11:45.885706+00:00",
+  "generated_at": "2026-12-16T09:57:06.550962+00:00",
   "rate_sources": {
     "DGS10": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10",
     "DFII10": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFII10",
     "T10YIE": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=T10YIE"
   },
-  "as_of": "2026-12-11",
+  "as_of": "2026-12-14",
   "regime": "UNDETERMINED",
   "regime_note": "ELEVATED valuation vulnerability + MODERATE discount-rate shock + UNRATED earnings confirmation.",
   "pillars": {
     "valuation": {
       "label": "Valuation Vulnerability",
       "state": "ELEVATED",
-      "equity_yield_gap": 3.23,
+      "equity_yield_gap": 3.24,
       "forward_earnings_yield": 6.02,
       "forward_pe": 16.6,
       "as_of": "2026-12-11",
       "source": "FactSet Earnings Insight",
       "source_url": "https://advantage.factset.com/hubfs/Website/Resources%20Section/Research%20Desk/Earnings%20Insight/EarningsInsight_121126.pdf",
       "date_type": "REPORT_DATE",
-      "real10y": 2.79
+      "real10y": 2.78
     },
     "discount": {
       "label": "Discount-Rate Shock",
       "state": "MODERATE",
-      "real10y": 2.79,
-      "real_1m_change_bp": 1.0,
-      "real_3m_change_bp": 19.0,
-      "term_premium": 0.9048,
-      "term_premium_1m_change_bp": 0.6,
-      "term_premium_as_of": "2026-12-04",
-      "term_premium_quality": "STALE",
+      "real10y": 2.78,
+      "real_1m_change_bp": -13.0,
+      "real_3m_change_bp": 16.0,
+      "term_premium": 0.8474,
+      "term_premium_1m_change_bp": -7.0,
+      "term_premium_as_of": "2026-12-11",
+      "term_premium_quality": "AUTO",
       "term_premium_source": "https://fred.stlouisfed.org/series/THREEFYTP10",
-      "breakeven10y": 2.09
+      "breakeven10y": 2.08
     },
     "earnings": {
       "label": "Earnings Confirmation",
@@ -52,18 +52,16 @@
     }
   },
   "context": {
-    "nominal10y": 4.88,
+    "nominal10y": 4.86,
     "ai_credit_premium_bp": 37.0
   },
   "data_quality": {
     "rates": "AUTO",
-    "term_premium": "STALE",
+    "term_premium": "AUTO",
     "forward_pe": "AUTO",
     "earnings": "CURRENT",
     "earnings_source": "AUTO_PROXY",
     "ai_credit": "MANUAL",
-    "warnings": [
-      "Term premium stale: displayed for reference, excluded from shock signal"
-    ]
+    "warnings": []
   }
 }
