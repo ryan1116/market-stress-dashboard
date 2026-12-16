@@ -1,12 +1,28 @@
 {
   "source": "DART 공시검색",
   "corp_code": "00269922",
-  "as_of": "2026-12-08",
-  "from": "2026-06-08",
-  "to": "2026-12-08",
+  "as_of": "2026-12-16",
+  "from": "2026-06-16",
+  "to": "2026-12-16",
   "includes_corrections": true,
-  "total": 20,
+  "total": 22,
   "items": [
+    {
+      "date": "2026-12-16",
+      "title": "주주명부폐쇄기간또는기준일설정",
+      "filer": "인바디",
+      "receipt": "20261216900795",
+      "remarks": "코",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216900795"
+    },
+    {
+      "date": "2026-12-10",
+      "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "filer": "김도성",
+      "receipt": "20261210000409",
+      "remarks": "",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210000409"
+    },
     {
       "date": "2026-11-16",
       "title": "분기보고서 (2026.09)",
