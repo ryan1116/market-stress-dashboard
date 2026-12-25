@@ -3906,7 +3906,7 @@
   },
   {
     "version": "0.2.4",
-    "generated_at": "2026-12-24T02:52:53.781932+00:00",
+    "generated_at": "2026-12-25T02:43:56.000966+00:00",
     "rate_sources": {
       "DGS10": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10",
       "DFII10": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFII10",
@@ -3914,7 +3914,7 @@
     },
     "as_of": "2026-12-22",
     "regime": "UNDETERMINED",
-    "regime_note": "ELEVATED valuation vulnerability + MODERATE discount-rate shock + UNRATED earnings confirmation.",
+    "regime_note": "ELEVATED valuation vulnerability + MODERATE discount-rate shock + UNAVAILABLE earnings confirmation.",
     "pillars": {
       "valuation": {
         "label": "Valuation Vulnerability",
@@ -3943,18 +3943,18 @@
       },
       "earnings": {
         "label": "Earnings Confirmation",
-        "state": "UNRATED",
-        "source_mode": "AUTO_PROXY",
-        "revision_60d": 2.22,
+        "state": "UNAVAILABLE",
+        "source_mode": "FALLBACK",
+        "revision_60d": 1.2,
         "seasonal_benchmark_60d": null,
         "revision_surprise": null,
         "baseline_mode": "DISABLED",
-        "coverage_weight": 0.384,
-        "companies_used": 20,
-        "quality": "CURRENT",
-        "analyst_revision_breadth": 0.464,
-        "positive_company_weight": 0.735,
-        "as_of": "2026-12-14"
+        "coverage_weight": null,
+        "companies_used": null,
+        "quality": "STALE",
+        "analyst_revision_breadth": null,
+        "positive_company_weight": null,
+        "as_of": "2026-08-31"
       }
     },
     "context": {
@@ -3965,10 +3965,13 @@
       "rates": "AUTO",
       "term_premium": "AUTO",
       "forward_pe": "AUTO",
-      "earnings": "CURRENT",
-      "earnings_source": "AUTO_PROXY",
+      "earnings": "STALE",
+      "earnings_source": "FALLBACK",
       "ai_credit": "MANUAL",
-      "warnings": []
+      "warnings": [
+        "Proxy rejected: proxy date not current",
+        "Earnings input: STALE"
+      ]
     }
   }
 ]
