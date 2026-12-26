@@ -3906,7 +3906,7 @@
   },
   {
     "version": "0.2.4",
-    "generated_at": "2026-12-25T02:43:56.000966+00:00",
+    "generated_at": "2026-12-26T02:32:44.762157+00:00",
     "rate_sources": {
       "DGS10": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10",
       "DFII10": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFII10",
@@ -3937,7 +3937,7 @@
         "term_premium": 0.8779,
         "term_premium_1m_change_bp": -7.0,
         "term_premium_as_of": "2026-12-18",
-        "term_premium_quality": "AUTO",
+        "term_premium_quality": "STALE",
         "term_premium_source": "https://fred.stlouisfed.org/series/THREEFYTP10",
         "breakeven10y": 2.16
       },
@@ -3963,12 +3963,13 @@
     },
     "data_quality": {
       "rates": "AUTO",
-      "term_premium": "AUTO",
+      "term_premium": "STALE",
       "forward_pe": "AUTO",
       "earnings": "STALE",
       "earnings_source": "FALLBACK",
       "ai_credit": "MANUAL",
       "warnings": [
+        "Term premium stale: displayed for reference, excluded from shock signal",
         "Proxy rejected: proxy date not current",
         "Earnings input: STALE"
       ]
