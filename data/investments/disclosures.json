@@ -1,11 +1,11 @@
 {
   "source": "DART 공시검색",
   "corp_code": "00269922",
-  "as_of": "2026-12-21",
-  "from": "2026-06-21",
-  "to": "2026-12-21",
+  "as_of": "2026-12-31",
+  "from": "2026-06-30",
+  "to": "2026-12-31",
   "includes_corrections": true,
-  "total": 22,
+  "total": 21,
   "items": [
     {
       "date": "2026-12-16",
@@ -174,14 +174,6 @@
       "receipt": "20260703000345",
       "remarks": "",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260703000345"
-    },
-    {
-      "date": "2026-06-26",
-      "title": "주식등의대량보유상황보고서(일반)",
-      "filer": "차인준",
-      "receipt": "20260626000237",
-      "remarks": "",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260626000237"
     }
   ]
 }
