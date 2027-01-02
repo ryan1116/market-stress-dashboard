@@ -1,6 +1,6 @@
 {
   "version": "0.2.4",
-  "generated_at": "2027-01-01T03:03:31.753665+00:00",
+  "generated_at": "2027-01-02T02:51:20.532200+00:00",
   "rate_sources": {
     "DGS10": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10",
     "DFII10": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFII10",
@@ -8,18 +8,18 @@
   },
   "as_of": "2026-12-30",
   "regime": "UNDETERMINED",
-  "regime_note": "ELEVATED valuation vulnerability + MODERATE discount-rate shock + UNRATED earnings confirmation.",
+  "regime_note": "UNAVAILABLE valuation vulnerability + MODERATE discount-rate shock + UNRATED earnings confirmation.",
   "pillars": {
     "valuation": {
       "label": "Valuation Vulnerability",
-      "state": "ELEVATED",
-      "equity_yield_gap": 3.02,
-      "forward_earnings_yield": 5.92,
-      "forward_pe": 16.9,
-      "as_of": "2026-12-18",
-      "source": "FactSet Earnings Insight",
-      "source_url": "https://advantage.factset.com/hubfs/Website/Resources%20Section/Research%20Desk/Earnings%20Insight/EarningsInsight_121826.pdf",
-      "date_type": "REPORT_DATE",
+      "state": "UNAVAILABLE",
+      "equity_yield_gap": 2.39,
+      "forward_earnings_yield": 5.29,
+      "forward_pe": 18.9,
+      "as_of": "2026-09-21",
+      "source": "Reuters/LSEG",
+      "source_url": null,
+      "date_type": "INPUT_DATE",
       "real10y": 2.9
     },
     "discount": {
@@ -58,12 +58,13 @@
   "data_quality": {
     "rates": "AUTO",
     "term_premium": "STALE",
-    "forward_pe": "AUTO",
+    "forward_pe": "STALE",
     "earnings": "CURRENT",
     "earnings_source": "AUTO_PROXY",
     "ai_credit": "MANUAL",
     "warnings": [
-      "Term premium stale: displayed for reference, excluded from shock signal"
+      "Term premium stale: displayed for reference, excluded from shock signal",
+      "Forward P/E input: STALE"
     ]
   }
 }
